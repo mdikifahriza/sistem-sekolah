@@ -1,0 +1,7 @@
+{
+  "name": "EduNexus SaaS School Management System",
+  "description": "A comprehensive multi-tenant school management platform for SD–SMA/SMK with integrated LMS, CBT, Finance, and Analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
